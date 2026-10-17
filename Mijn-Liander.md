@@ -1,5 +1,3 @@
-# Mijn Liander
-
 The **Mijn Liander** integration brings your Liander energy account into [[Home Assistant](https://www.home-assistant.io/)](https://www.home-assistant.io/), allowing you to monitor the information available through your Mijn Liander account directly from your smart home dashboard.
 
 ## Features
